@@ -2,6 +2,15 @@
 
 h1 {
     color: blue;
+    border: 10px solid orange;
+    margin-left: 10px;
+
+    /* padding: 20px; */
+    padding-inline: 20px;
+    padding-block: 50px;
+
+    /* fit-content gjør at størrelsen justeres basert på innholdet */
+    width: fit-content;
 }
 
 li {
@@ -32,7 +41,42 @@ ul {
 
     /* Vertikal margins:  */
     margin-top: 100px;
-    margin-bottom: 100px;
+    margin-bottom: 500px;
     
-    margin-block: 100px;
+    /* margin-block: 100px 50px; */
+}
+
+div {
+    /* default display for div elementer (og mange andre elementer også) er block */
+    display: inline-block;
+}
+
+#box1 {
+    background-color: red;
+    width: 150px;
+    height: 50px;
+
+    /* Border needs 3 things: 
+    1. a size (ex: 10px) 
+    2. a style (usually we just use solid)
+    3. a color (ex: orange) */
+    border: 10px solid orange;
+}
+
+#box2 {
+    background-color: green;
+    width: 50px;
+    height: 50px;
+
+    /*
+    margin-right: 50px;
+    margin-left: 25px;
+*/
+    margin-inline: 50px 25px;
+}
+
+#box3 {
+    background-color: blue;
+    width: 50px;
+    height: 50px;
 }
