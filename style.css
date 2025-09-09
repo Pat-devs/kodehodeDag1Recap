@@ -21,6 +21,8 @@ li {
 ul {
     background-color: rgb(55, 67, 109);
     
+    /* Horisonal margins: */
+
     /*
     margin-left: 50px;
     margin-right: 50px;*/
@@ -28,6 +30,9 @@ ul {
     /* For å sette margin på begge sider, kan vi bruke margin-inline istedet for både margin-left og margin-right */
     margin-inline: 50px;
 
+    /* Vertikal margins:  */
     margin-top: 100px;
     margin-bottom: 100px;
+    
+    margin-block: 100px;
 }
