@@ -40,20 +40,28 @@ ul {
     margin-inline: 50px;
 
     /* Vertikal margins:  */
-    margin-top: 100px;
     margin-bottom: 500px;
+    margin-top: 100px;
     
     /* margin-block: 100px 50px; */
 }
 
-div {
-    /* default display for div elementer (og mange andre elementer også) er block */
-    display: inline-block;
+
+/* Flexbox eksempler: */
+
+/* flexbox container: */
+#box-container {
+    border: 2px solid black;
+    
+    display: flex;
+    flex-wrap: wrap; /* Moves items to line below if there is not enough space */
+    flex-direction: column;
 }
 
+/* flexbox items: */ 
 #box1 {
     background-color: red;
-    width: 150px;
+    width: 50px;
     height: 50px;
 
     /* Border needs 3 things: 
