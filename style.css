@@ -1,7 +1,7 @@
 /* Button  */
 div {
-  width: 89px;
-  height: 29px;
+  width: 50%;
+  aspect-ratio: 1;
 
   background: #ff0000;
   border: 1px solid #00a2ff;
@@ -12,6 +12,7 @@ div {
   3. Blur
   4. Color
   */
-  box-shadow: 8px 8px 4px yellow;
-  border-radius: 15px;
+  /* box-shadow: 8px 8px 4px yellow, -8px -8px 4px green, 28px 0px 4px blue; */
+
+  border-radius: 50%;
 }
